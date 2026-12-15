@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 996013814bd5e7f4c95fd71aa0cc92da, type: 3}
+  m_Name: Chapter 2
+  m_EditorClassIdentifier: Assembly-CSharp::ChapterData
+  chapterName: Chapter 2
+  deliveries:
+  - {fileID: 11400000, guid: 4d59dc59f124ec94bacce08fd5c6efa5, type: 2}
+  - {fileID: 11400000, guid: 9d02692ba997b8445b6dd5b2179fb84a, type: 2}
+  - {fileID: 11400000, guid: a52c5824bc6115b47a1d549da77d14c3, type: 2}

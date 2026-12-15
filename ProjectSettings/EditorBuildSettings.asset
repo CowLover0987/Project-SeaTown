@@ -6,7 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+    path: Assets/Scenes/Main Menu.unity
+    guid: d738cc1035fa2df4e82e5c98e02938e9
+  - enabled: 1
+    path: Assets/Scenes/SeaTown.unity
     guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
+    com.unity.adaptivePerformance.basic.provider_settings: {fileID: 11400000, guid: 7f217d4837b3fde40b97099ff46c9426, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: b42e6ae1d86805c4e91f93a3002adf06, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 5efbb1fd75960554da6236d8b22969a0, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
